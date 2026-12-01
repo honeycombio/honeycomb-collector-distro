@@ -11,10 +11,17 @@
   // Pull request titles must follow conventional commits; dependency updates
   // use "maint:" in this repo. The label puts them under Maintenance in the
   // generated release notes (.github/release.yml).
+  // config:recommended sets "chore:" or "fix:" for each dependency, which
+  // overrides semanticCommitType, so that preset is turned off.
+  ignorePresets: [":semanticPrefixFixDepsChoreOthers"],
   semanticCommits: "enabled",
   semanticCommitType: "maint",
   semanticCommitScope: null,
   labels: ["type: dependencies"],
+
+  // Commits are authored by houndtravisci, the account that owns GHA_PR_TOKEN.
+  // Without this, Renovate uses an address that belongs to Mend.
+  gitAuthor: "houndtravisci <19418027+houndtravisci@users.noreply.github.com>",
 
   // Holds a release back long enough for a yanked or bad one to surface.
   minimumReleaseAge: "3 days",
