@@ -29,9 +29,9 @@ jobs:
           name: Login to Docker Hub
           command: echo $DOCKER_PASSWORD | docker login -u $DOCKER_USERNAME --password-stdin
       - aws-cli/setup:
-          role-arn: "arn:aws:iam::702835727665:role/circleci-public-repos"
-          role-session-name: "honeycomb-collector-distro"
-          aws-region: AWS_REGION
+          role_arn: "arn:aws:iam::702835727665:role/circleci-public-repos"
+          role_session_name: "honeycomb-collector-distro"
+          region: ${AWS_REGION}
       - aws-ecr/ecr_login:
           public_registry: true
       - run:
@@ -49,9 +49,9 @@ jobs:
               -t public.ecr.aws/honeycombio/honeycomb-opentelemetry-collector:$CIRCLE_TAG \
               -t public.ecr.aws/honeycombio/honeycomb-opentelemetry-collector:latest \
               .
-      - docker/update-description:
-          docker-username: DOCKER_USERNAME
-          docker-password: DOCKER_PASSWORD
+      - docker/update_description:
+          docker_username: DOCKER_USERNAME
+          docker_password: DOCKER_PASSWORD
           image: honeycombio/honeycomb-opentelemetry-collector
 workflows:
   version: 2
