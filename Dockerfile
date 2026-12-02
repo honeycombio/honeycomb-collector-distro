@@ -3,11 +3,7 @@
 # the arm64 half of a multi-arch build take most of a 44-minute release.
 # buildx sets BUILDARCH, TARGETOS, and TARGETARCH; the Makefile scopes them to
 # the builder call (see the comment there).
-#
-# Pinned to Go 1.27.3: Go 1.27.4 rejects symbolic-go v0.0.8's
-# `-Wl,-rpath <path>` cgo flag. Unpin once the symbolicator processors ship
-# a symbolic-go with honeycombio/symbolic-go#33.
-FROM --platform=$BUILDPLATFORM golang:1.27.3 AS build
+FROM --platform=$BUILDPLATFORM golang:1.27 AS build
 
 ARG BUILDARCH
 ARG TARGETOS
