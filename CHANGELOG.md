@@ -2,6 +2,25 @@
 
 ## Unreleased
 
+## v0.0.49 [beta] - 2026-12-02
+
+Builds with Go 1.27.4. `symbolic-go` moves to v0.0.9, because Go 1.27.4 rejects a cgo flag in v0.0.8. Dependency updates now come from Renovate instead of a custom workflow. The collector libs are unchanged: core v1.72.0/v0.166.0 and contrib v0.166.0 are still the latest upstream releases.
+
+### 🐛 Fixes
+
+- fix: build with Go 1.27.4 using symbolic-go v0.0.9 (#173) | @tdarwin
+
+### 🛠️ Maintenance
+
+- maint: update circleci orbs (#166, #170) | @houndtravisci
+- maint: update github actions (#169, #171) | @houndtravisci
+
+### 🤖 CI
+
+- maint: replace the dependency update script with Renovate (#157) | @tdarwin
+- maint: use maint: titles and the houndtravisci author for Renovate PRs (#168) | @tdarwin
+- ci: use the parameter names of the new CircleCI orb majors (#174) | @tdarwin
+
 ## v0.0.48 [beta] - 2026-11-26
 
 Adds the `forward` connector and the `cumulative_to_delta`, `geoip`, `groupbyattrs` and `probabilistic_sampler` processors. `geoip` is alpha upstream and needs a MaxMind database file at runtime, which the distro doesn't ship.
