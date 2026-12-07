@@ -36,9 +36,9 @@ processors:
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/processor/geoipprocessor v0.166.0
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/processor/groupbyattrsprocessor v0.166.0
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/processor/probabilisticsamplerprocessor v0.166.0
-  - gomod: github.com/honeycombio/opentelemetry-collector-symbolicator/sourcemapprocessor v1.0.4
-  - gomod: github.com/honeycombio/opentelemetry-collector-symbolicator/dsymprocessor v1.0.3
-  - gomod: github.com/honeycombio/opentelemetry-collector-symbolicator/proguardprocessor v1.0.1
+  - gomod: github.com/honeycombio/opentelemetry-collector-symbolicator/sourcemapprocessor v1.0.5
+  - gomod: github.com/honeycombio/opentelemetry-collector-symbolicator/dsymprocessor v1.0.4
+  - gomod: github.com/honeycombio/opentelemetry-collector-symbolicator/proguardprocessor v1.0.2
 
 receivers:
   - gomod: go.opentelemetry.io/collector/receiver/nopreceiver v0.166.0
@@ -73,9 +73,3 @@ extensions:
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/extension/pprofextension v0.166.0
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/extension/storage/filestorage v0.166.0
   - gomod: github.com/honeycombio/honeycomb-auth-extension/honeycombauthextension v0.3.0
-
-replaces:
-  # TODO: remove once the symbolicator processors release a build with symbolic-go v0.0.9 or later.
-  # v0.0.8's `-Wl,-rpath <path>` cgo flag is rejected by Go 1.27.4 ("invalid flag in #cgo LDFLAGS");
-  # v0.0.9 uses the comma form (honeycombio/symbolic-go#33).
-  - github.com/honeycombio/symbolic-go => github.com/honeycombio/symbolic-go v0.0.9
