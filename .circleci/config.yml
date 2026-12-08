@@ -2,7 +2,7 @@ version: 2.1
 
 orbs:
   docker: circleci/docker@4.0.2
-  aws-cli: circleci/aws-cli@5.4.3
+  aws-cli: circleci/aws-cli@5.5.0
   aws-ecr: circleci/aws-ecr@10.0.0
 
 executors:
