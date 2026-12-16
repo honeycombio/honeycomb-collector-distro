@@ -24,6 +24,7 @@ docker run \
 | Exporter       | nopexporter    | [nopexporter](https://pkg.go.dev/go.opentelemetry.io/collector/exporter/nopexporter) |
 | Exporter       | otlphttpexporter | [otlphttpexporter](https://pkg.go.dev/go.opentelemetry.io/collector/exporter/otlphttpexporter) |
 | Exporter       | fileexporter   | [fileexporter](https://pkg.go.dev/github.com/open-telemetry/opentelemetry-collector-contrib/exporter/fileexporter) |
+| Exporter       | kafkaexporter  | [kafkaexporter](https://pkg.go.dev/github.com/open-telemetry/opentelemetry-collector-contrib/exporter/kafkaexporter) |
 | Exporter       | enhanceindexings3exporter | [enhanceindexings3exporter](https://pkg.go.dev/github.com/honeycombio/enhance-indexing-s3-exporter/enhanceindexings3exporter) |
 | Connector      | routingconnector | [routingconnector](https://pkg.go.dev/github.com/open-telemetry/opentelemetry-collector-contrib/connector/routingconnector) |
 | Connector      | forwardconnector | [forwardconnector](https://pkg.go.dev/go.opentelemetry.io/collector/connector/forwardconnector) |
