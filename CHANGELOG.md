@@ -4,7 +4,7 @@
 
 ### ✨ Features
 
-- feat: add kafkaexporter | @MikeGoldsmith
+- feat: add kafkaexporter (#182) | @MikeGoldsmith
 
 ## v0.0.49 [beta] - 2026-12-02
 
