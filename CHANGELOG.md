@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### ✨ Features
+
+- feat: add kafkaexporter (#182) | @MikeGoldsmith
+
 ## v0.0.49 [beta] - 2026-12-02
 
 Builds with Go 1.27.4. `symbolic-go` moves to v0.0.9, because Go 1.27.4 rejects a cgo flag in v0.0.8. Dependency updates now come from Renovate instead of a custom workflow. The collector libs are unchanged: core v1.72.0/v0.166.0 and contrib v0.166.0 are still the latest upstream releases.
