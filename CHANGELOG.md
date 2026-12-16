@@ -2,9 +2,19 @@
 
 ## Unreleased
 
+## v0.0.50 [beta] - 2026-12-16
+
+Adds the `kafka` exporter, so the distro can publish to Kafka as well as read from it. The symbolicator processors move to builds with `symbolic-go` v0.0.9, which drops the replace that v0.0.49 needed. The collector libs are unchanged at core v1.72.0/v0.166.0 and contrib v0.166.0.
+
 ### ✨ Features
 
 - feat: add kafkaexporter (#182) | @MikeGoldsmith
+
+### 🛠️ Maintenance
+
+- maint: bump the symbolicator processors and drop the symbolic-go replace (#177) | @tdarwin
+- maint: update `enhanceindexings3exporter` to v0.0.34 (#176) | @houndtravisci
+- maint: update dependency aws-cli to v5.5.0 (#178) | @houndtravisci
 
 ## v0.0.49 [beta] - 2026-12-02
 
